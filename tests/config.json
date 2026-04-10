@@ -1,0 +1,22 @@
+{
+  "baseUrl": "https://animated-gingersnap-8cf7f2.netlify.app/",
+  "credentials": {
+    "email": "admin",
+    "password": "password123"
+  },
+  "sections": {
+    "webApplication": "Web Application",
+    "mobileApplication": "Mobile Application"
+  },
+  "columns": {
+    "todo": "To Do",
+    "inProgress": "In Progress",
+    "done": "Done"
+  },
+  "timeouts": {
+    "test": 30000,
+    "expect": 10000,
+    "action": 10000,
+    "navigation": 15000
+  }
+}
